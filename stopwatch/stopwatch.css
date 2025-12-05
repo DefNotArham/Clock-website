@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background: #333;
+  padding: 20px;
+}
+
+header nav ul {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 5rem;
+}
+
+header nav ul li {
+  list-style: none;
+  padding: 10px 20px;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  color: white;
+}
+
+header nav ul li:nth-child(1) {
+  background-color: white;
+}
+
+.select {
+  color: black;
+}
+
+section {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+.stopwatch-container h1 {
+  font-size: 6.25rem;
+  padding: 4rem 8rem;
+  font-family: Consolas, monospace;
+  color: rgba(104, 104, 104, 0.558);
+}
+
+.stopwatch-container {
+  background-color: whitesmoke;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 10px;
+}
+.buttons {
+  display: flex;
+  padding: 30px;
+  gap: 2rem;
+}
+
+.buttons button {
+  padding: 14px 25px;
+  cursor: pointer;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.buttons button:nth-child(1) {
+  background-color: gray;
+}
+
+.buttons button:nth-child(2) {
+  background-color: green;
+}
+
+.buttons button:nth-child(3) {
+  background-color: red;
+}

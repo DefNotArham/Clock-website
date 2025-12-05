@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background: #333;
+  padding: 20px;
+}
+
+header nav ul {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 5rem;
+}
+
+header nav ul li {
+  list-style: none;
+  padding: 10px 20px;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  color: white;
+}
+
+header nav ul li:nth-child(3) {
+  background-color: white;
+}
+
+.select {
+  color: black;
+}
+
+section {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+section h1 {
+  font-size: 6.25rem;
+  padding: 4rem 8rem;
+  font-family: Consolas, monospace;
+  color: rgba(104, 104, 104, 0.558);
+}
+
+#popup {
+  display: none;
+  background-color: rgb(208, 208, 208);
+  padding: 2rem 8rem;
+  margin-top: 40px;
+  border: solid 2px gray;
+}
+
+#popup input {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 30px;
+  font-size: 15px;
+}
+
+#setTimer {
+  background-color: red;
+  font-size: 0.9rem;
+}
+
+#startTimer {
+  background-color: rgb(25, 182, 25);
+  font-size: 0.9rem;
+}
+#pauseTimer {
+  background-color: blue;
+  font-size: 0.9rem;
+}
+
+#confirmTime {
+  background-color: rgb(255, 255, 255);
+  color: rgb(119, 119, 119);
+}
+
+section button {
+  padding: 14px 25px;
+  cursor: pointer;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}

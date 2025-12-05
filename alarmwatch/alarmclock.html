@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="alarmclock.css" />
+  </head>
+  <body>
+    <!DOCTYPE html>
+    <html>
+      <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      </head>
+      <body>
+        <header>
+          <nav>
+            <ul>
+              <li>
+                <a href="../stopwatch/stopwatch.html">Stop watch</a>
+              </li>
+              <li>
+                <a class="select" href="../alarmwatch/alarmclock.html"
+                  >Alarm Clock</a
+                >
+              </li>
+              <li><a href="../Timer/timer.html">Timer</a></li>
+              <li><a href="../Time/time.html">Time</a></li>
+            </ul>
+          </nav>
+        </header>
+
+        <section>
+          <div>
+            <h2>00:00:00</h2>
+            <p id="p"></p>
+          </div>
+
+          <div>
+            <label>Set Alarm (HH:MM:SS):</label>
+            <input id="hour" type="number" placeholder="Hour" />
+            <input id="minute" type="number" placeholder="Minute" />
+            <input id="second" type="number" placeholder="Second" />
+            <button id="setAlarm">Set Alarm</button>
+            <p id="alarmSetp"></p>
+          </div>
+        </section>
+      </body>
+    </html>
+
+    <script src="alarmclock.js"></script>
+  </body>
+</html>
